@@ -7,7 +7,7 @@
 
 - 👯 I’m looking to collaborate on [my disaster relief project DisasMap](https://github.com/elifseckin/DisasMap)
 
-- 📝 I regularly write articles on [https://www.theistanbulchronicle.com/](https://www.theistanbulchronicle.com/)
+- 📝 I regularly write articles on [https://www.theistanbulchronicle.com/](https://www.theistanbulchronicle.com/post/the-istanbul-hippodrome-a-time-capsule-of-the-ancient-romanians)
 
 - 📫 How to reach me **eseckin11@gmail.com**
 
